@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DJ: The Unfinished Story</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="card">
+
+        <!-- INTRO SCREEN -->
+        <section class="screen active" id="intro">
+
+            <p class="small-reveal">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1>Hey Deborah...</h1>
+
+            <h2>MAMAA ❤️</h2>
+
+            <p>I know you weren't expecting this 😂</p>
+
+            <p>But DJ has something to ask you.</p>
+
+            <button onclick="startStory()">
+                OPEN THE STORY 👀
+            </button>
+
+        </section>
+
+
+        <!-- MEMORY SCREEN -->
+        <section class="screen" id="memory">
+
+            <p class="small-reveal">CHAPTER ONE</p>
+
+            <h1>Remember DJ?</h1>
+
+            <h2>Deborah + Jooh = DJ.</h2>
+
+            <p>
+                Some names are just names...
+                but some carry memories.
+            </p>
+
+            <button onclick="nextScreen('question')">
+                CONTINUE ❤️
+            </button>
+
+        </section>
+
+
+        <!-- QUESTION SCREEN -->
+        <section class="screen" id="question">
+
+            <p class="small-reveal">A LITTLE QUESTION</p>
+
+            <h1>Be honest...</h1>
+
+            <h2>Do you ever miss those little moments?</h2>
+
+            <div class="answer-buttons">
+
+                <button onclick="answer('Maybe sometimes 🤭')">
+                    Maybe sometimes 🤭
+                </button>
+
+                <button onclick="answer('Not even a little 😂')">
+                    Not even a little 😂
+                </button>
+
+                <button onclick="answer('Let us not talk about it ❤️')">
+                    Let us not talk about it ❤️
+                </button>
+
+            </div>
+
+            <p id="response"></p>
+
+        </section>
+
+
+        <!-- ENDING SCREEN -->
+        <section class="screen" id="ending">
+
+            <p class="small-reveal">BEFORE YOU GO...</p>
+
+            <h1>One last thing...</h1>
+
+            <h2>Mamaa... ❤️</h2>
+
+            <p>Can I tell you something?</p>
+
+            <p>
+                Some memories don't need explanations.
+                They simply remain special.
+            </p>
+
+            <p>
+                I'm not here to make promises.
+                I just wanted to share this little moment.
+            </p>
+
+            <h2>So... what if? 👀</h2>
+
+            <button onclick="nextScreen('final')">
+                ONE LAST PAGE
+            </button>
+
+        </section>
+
+
+        <!-- FINAL SCREEN -->
+
+<section class="screen" id="final">
+
+    <div class="reveal-heart">♡</div>
+
+    <p class="small-reveal">A LITTLE SECRET...</p>
+
+    <h1> MAMAA</h1>
+
+    <h2>There is something I never really said...</h2>
+
+    <p>
+        Sometimes I wish you could see yourself through my eyes,
+        even if it was just for a moment.
+    </p>
+
+    <p>
+        Maybe then you'd understand why your smile,
+        your little ways, and even the simplest moments
+        we shared still mean so much to me.
+    </p>
+
+    <p>
+        I don't know what tomorrow holds for us,
+        but if life ever gives us another beautiful chapter,
+        I'd be happy to write it with you.
+    </p>
+
+    <p>Some feelings are simply too special to forget. ❤️</p>
+
+    <p class="signature">— Your Jooh ❤️</p>
+
+</section>
+
+
+    </main>
+
+
+    <!-- MUSIC CONTROL -->
+    <button id="musicButton" onclick="toggleMusic()">
+        🔇 Music OFF
+    </button>
+
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="music" loop preload="auto">
+        <source src="romantic.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- OPENING SOUND -->
+    <audio id="openingSound" preload="auto">
+        <source src="opening.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- BUTTON CLICK SOUND -->
+    <audio id="clickSound" preload="auto">
+        <source src="click.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- FINAL REVEAL SOUND -->
+    <audio id="finalSound" preload="auto">
+        <source src="final.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <footer>
+        <p>DJ: THE UNFINISHED STORY ❤️</p>
+      <button id="replayButton" onclick="restartStory()" style="display: none;">
+    ONE MORE TIME? ↻
+      </button>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
